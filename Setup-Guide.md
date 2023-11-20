@@ -15,11 +15,19 @@ sudo dnf install java-1.8.0-openjdk.x86_64
 ```
 ## All Platforms
 
-Download and extract the latest WOLS .zip/.tar.gz package to `/opt`.
+Choose between a `.zip` or `.tar.gz` format package.
+
+Option 1: Download and extract the latest WOLS .zip package to `/opt`.
 
 ```
 wget https://github.com/gyk4j/wols/releases/download/vx.x.x/wols-x.x.x-SNAPSHOT.zip
 sudo unzip wols-x.x.x-SNAPSHOT.zip -d /opt/wols-x.x.x
+```
+
+Option 2: Download and extract the latest WOLS .tar.gz package to `/opt`.
+
+```
+wget https://github.com/gyk4j/wols/releases/download/vx.x.x/wols-x.x.x-SNAPSHOT.tar.gz
 sudo tar -xzvf wols-x.x.x-SNAPSHOT.tar.gz -C /opt/wols-x.x.x
 ```
 
